@@ -1,7 +1,13 @@
+<img src="./assets/readme/hero.svg" width="100%" alt="一份报纸只露出三条筛选后的新闻，表示热点会先过滤再推送">
+
+这是热点助手 TrendRadar 的这份副本，可以把筛过的新闻推到 Telegram。它想解决的事很具体：别把整个时间线刷完，只看你点名要看的那些。
+
+下面仍是原来的完整说明，包括部署、配置和常见问题。这里只把开头说成人话，没有删步骤。
+
 <div align="center" id="trendradar">
 
 <a href="https://github.com/sansan0/TrendRadar" title="TrendRadar">
-  <img src="/_image/banner.webp" alt="TrendRadar Banner" width="80%">
+  <img src="_image/banner.webp" alt="TrendRadar Banner" width="80%">
 </a>
 
 最快<strong>30秒</strong>部署的热点助手 —— 告别无效刷屏，只看真正关心的新闻资讯
@@ -957,7 +963,7 @@ GitHub 一键 Fork 即可使用，无需编程基础。
    3. 按照下面图片操作，关联个人微信
    4. 配置好后，手机上的企业微信 App 可以删除
 
-   <img src="_image/wework.png" title="个人微信推送配置"/>
+   <img src="_image/wework.png" alt="个人微信推送配置示意" title="个人微信推送配置"/>
 
    **说明**：
    - 与企业微信机器人使用相同的 Webhook 地址
@@ -3279,7 +3285,7 @@ Cherry Studio 提供 GUI 配置界面，5 分钟快速部署，复杂的部分�
 
 > 💡 **提示**：实际不建议一次性问多个问题。如果你选择的 AI 模型连下图的按顺序调用都无法做到，建议换一个。
 
-<img src="/_image/ai2.png" alt="mcp 使用效果图" width="600">
+<img src="_image/ai2.png" alt="mcp 使用效果图" width="600">
 
 <br>
 
@@ -3677,7 +3683,7 @@ MCP Inspector 是官方调试工具，用于测试 MCP 连接：
 
 |公众号关注 |
 |:---:|
-| <img src="_image/weixin.png" width="400" title="硅基茶水间"/> |
+| <img src="_image/weixin.png" width="400" alt="硅基茶水间微信群" title="硅基茶水间"/> |
 
 </div>
 
